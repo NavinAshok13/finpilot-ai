@@ -1,0 +1,6 @@
+Date,Description,Debit,Credit,Reference
+2026-12-03,UPI/409823/BigBasket Groceries,1850.50,,UPI2026120301
+2026-12-05,UPI/510293/Swiggy Dinner,420.00,,UPI2026120501
+not-a-date,,250.00,,
+2026-12-15,APOLLO PHARMACY,380.00,,POS2026121501
+2026-12-16,Invalid Amount Row,abc,,

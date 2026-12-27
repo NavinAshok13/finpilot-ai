@@ -1,0 +1,58 @@
+[
+  {
+    "label": "UPI debit (valid)",
+    "sender": "VK-HDFCBK",
+    "body": "INR 450.00 debited from A/c XX1234 on 15-12-26 via UPI to Swiggy Ref 612345678901.",
+    "expected_eligible": true,
+    "expected_type": "expense"
+  },
+  {
+    "label": "ATM withdrawal (non-expense transfer)",
+    "sender": "AD-ICICIB",
+    "body": "Rs.2,000.00 withdrawn from ATM using Debit Card XX5678 on 15-12-26.",
+    "expected_eligible": true,
+    "expected_type": "cash_withdrawal"
+  },
+  {
+    "label": "Salary credit",
+    "sender": "VM-SBIBNK",
+    "body": "Your A/c XX1234 is credited with Rs 55,000.00 on 01-12-26 by NEFT Salary Ref NEFT998877.",
+    "expected_eligible": true,
+    "expected_type": "income"
+  },
+  {
+    "label": "Refund / reversal",
+    "sender": "VK-AXISBK",
+    "body": "INR 1,299.00 refunded to your A/c XX1234 by Amazon Ref REV445566.",
+    "expected_eligible": true,
+    "expected_type": "refund"
+  },
+  {
+    "label": "OTP message (MUST BE IGNORED)",
+    "sender": "VM-AUTHMSG",
+    "body": "Your OTP for online banking login is 482910. Do not share this code with anyone.",
+    "expected_eligible": false,
+    "expected_type": null
+  },
+  {
+    "label": "Personal conversation (MUST BE IGNORED)",
+    "sender": "+919876543210",
+    "body": "Hey, are we meeting for coffee at 5pm today?",
+    "expected_eligible": false,
+    "expected_type": null
+  },
+  {
+    "label": "Promotional loan offer (MUST BE IGNORED)",
+    "sender": "VK-PROMO",
+    "body": "Pre-approved personal loan offer! Apply now for instant discount.",
+    "expected_eligible": false,
+    "expected_type": null
+  },
+  {
+    "label": "Ambiguous bank format (queued for review)",
+    "sender": "VK-MYBANK",
+    "body": "Bank alert for A/c XX9999 txn reference pending confirmation.",
+    "expected_eligible": true,
+    "expected_needs_review": true
+  }
+]

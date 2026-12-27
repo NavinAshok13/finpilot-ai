@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">FinPilot Companion</string>
+    <string name="sms_disclosure">FinPilot Companion optionally inspects incoming bank transaction alerts on-device ONLY after you grant permission. OTPs, verification codes, login alerts, and personal messages are strictly ignored and never uploaded. Only minimal structured transaction fields (amount, type, date, merchant, masked last-4 account digits, reference ID) are synced to your authenticated FinPilot AI account. Raw SMS messages are discarded immediately on-device. You can disable SMS detection or revoke permission at any time.</string>
+</resources>
